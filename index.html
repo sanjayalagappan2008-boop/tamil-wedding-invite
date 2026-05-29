@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Jeyaraj ❤️ Jothiroshini Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Cinzel',serif;
+background:black;
+overflow-x:hidden;
+color:white;
+}
+
+/* BACKGROUND */
+
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+background:
+linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85)),
+url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920');
+background-size:cover;
+background-position:center;
+z-index:-3;
+}
+
+.gold-particles{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-1;
+}
+
+.gold-particles span{
+position:absolute;
+display:block;
+width:4px;
+height:4px;
+background:gold;
+border-radius:50%;
+animation:float 10s linear infinite;
+opacity:0.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) scale(0);
+}
+100%{
+transform:translateY(-10vh) scale(1);
+}
+}
+
+/* ENVELOPE */
+
+.envelope-container{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+flex-direction:column;
+transition:1.5s;
+}
+
+.envelope{
+width:320px;
+height:220px;
+background:linear-gradient(145deg,#6d0000,#2a0000);
+position:relative;
+cursor:pointer;
+box-shadow:0 0 40px rgba(255,215,0,0.4);
+border:2px solid gold;
+}
+
+.envelope:before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+clip-path:polygon(0 0,50% 50%,100% 0);
+background:#b8860b;
+transform-origin:top;
+transition:1s;
+}
+
+.envelope.open:before{
+transform:rotateX(180deg);
+}
+
+.open-text{
+margin-top:30px;
+font-size:22px;
+color:gold;
+animation:blink 1.5s infinite;
+}
+
+@keyframes blink{
+50%{opacity:0.4;}
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+.hero-content{
+animation:fadeUp 2s ease;
+}
+
+.hero h1{
+font-size:70px;
+color:gold;
+text-shadow:0 0 20px gold;
+}
+
+.hero h2{
+font-size:32px;
+margin-top:20px;
+letter-spacing:4px;
+}
+
+.hero p{
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(80px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* SECTION */
+
+.section{
+padding:100px 10%;
+text-align:center;
+}
+
+.section-title{
+font-size:50px;
+color:gold;
+margin-bottom:50px;
+text-shadow:0 0 15px gold;
+}
+
+/* COUPLE */
+
+.couple{
+display:flex;
+gap:40px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.couple img{
+width:320px;
+border-radius:20px;
+border:3px solid gold;
+box-shadow:0 0 30px rgba(255,215,0,0.5);
+transition:0.5s;
+}
+
+.couple img:hover{
+transform:scale(1.05);
+}
+
+/* CARDS */
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,215,0,0.3);
+margin-top:40px;
+box-shadow:0 0 30px rgba(255,215,0,0.2);
+animation:fadeUp 1.5s ease;
+}
+
+.card h3{
+font-size:35px;
+color:gold;
+margin-bottom:20px;
+}
+
+.card p{
+font-size:18px;
+line-height:2;
+}
+
+/* BUTTON */
+
+.map-btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:gold;
+color:black;
+font-weight:bold;
+border-radius:40px;
+text-decoration:none;
+transition:0.4s;
+}
+
+.map-btn:hover{
+transform:scale(1.1);
+background:white;
+}
+
+/* TAMIL */
+
+.tamil{
+font-family:'Noto Serif Tamil',serif;
+}
+
+/* FOOTER */
+
+.footer{
+padding:80px 20px;
+text-align:center;
+font-size:22px;
+background:rgba(0,0,0,0.6);
+}
+
+.quote{
+font-size:30px;
+line-height:2;
+color:gold;
+margin-top:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.section-title{
+font-size:36px;
+}
+
+.card{
+padding:25px;
+}
+
+.couple img{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4dfdcf0d6b.mp3?filename=indian-temple-bells-110624.mp3" type="audio/mp3">
+</audio>
+
+<!-- PARTICLES -->
+
+<div class="gold-particles">
+<span style="left:10%;animation-delay:0s;"></span>
+<span style="left:20%;animation-delay:2s;"></span>
+<span style="left:30%;animation-delay:4s;"></span>
+<span style="left:40%;animation-delay:1s;"></span>
+<span style="left:50%;animation-delay:3s;"></span>
+<span style="left:60%;animation-delay:5s;"></span>
+<span style="left:70%;animation-delay:2s;"></span>
+<span style="left:80%;animation-delay:6s;"></span>
+<span style="left:90%;animation-delay:1s;"></span>
+</div>
+
+<!-- ENVELOPE -->
+
+<div class="envelope-container" id="envelopeContainer">
+
+<div class="envelope" id="envelope"></div>
+
+<div class="open-text">
+✨ Open Invitation ✨
+</div>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>JEYARAJ ❤️ JOTHIROSHINI</h1>
+
+<h2>Wedding Invitation</h2>
+
+<p>
+Together with their families,<br>
+request the honour of your gracious presence<br>
+at their wedding celebration.
+</p>
+
+</div>
+
+</section>
+
+<!-- COUPLE SECTION -->
+
+<section class="section">
+
+<h2 class="section-title">The Couple</h2>
+
+<div class="couple">
+
+<img src="SHRI1562.JPG" alt="couple"/>
+
+<img src="SHRI1550.JPG" alt="couple"/>
+
+<img src="SHRI1551.JPG" alt="couple"/>
+
+</div>
+
+</section>
+
+<!-- ENGLISH PAGE -->
+
+<section class="section">
+
+<h2 class="section-title">Engagement Ceremony</h2>
+
+<div class="card">
+
+<h3>Betrothal</h3>
+
+<p>
+6th September 2026<br>
+6:30 PM – 8:00 PM
+</p>
+
+<p>
+Dindigul Pettai Sathangudi Sathiriya Nadar Uravinmurai Meeting Hall,<br>
+Yanaitheppam, Madurai Road, Dindigul
+</p>
+
+<a class="map-btn"
+href="https://maps.app.goo.gl/ovJSK6XPK82Kcay87?g_st=ac"
+target="_blank">
+Open Venue Map
+</a>
+
+</div>
+
+</section>
+
+<!-- WEDDING -->
+
+<section class="section">
+
+<h2 class="section-title">Wedding Ceremony</h2>
+
+<div class="card">
+
+<h3>Muhurtham</h3>
+
+<p>
+7th September 2026<br>
+6:00 AM – 7:00 AM
+</p>
+
+<p>
+Dindigul Pettai Sathangudi Sathiriya Nadar Uravinmurai Meeting Hall,<br>
+Yanaitheppam, Madurai Road, Dindigul
+</p>
+
+<a class="map-btn"
+href="https://maps.app.goo.gl/ovJSK6XPK82Kcay87?g_st=ac"
+target="_blank">
+Open Venue Map
+</a>
+
+</div>
+
+</section>
+
+<!-- FAMILY -->
+
+<section class="section">
+
+<h2 class="section-title">With Blessings From</h2>
+
+<div class="card">
+
+<p>
+Bride Parents<br><br>
+
+<strong>
+SETHURAMAPANDIAN AL<br>
+&
+SHANTHALAKSHMI M
+</strong>
+</p>
+
+<br><br>
+
+<p>
+Groom Parents<br><br>
+
+<strong>
+KATHIRESAN A<br>
+&
+JAYA K
+</strong>
+</p>
+
+</div>
+
+</section>
+
+<!-- TAMIL PAGE -->
+
+<section class="section tamil">
+
+<h2 class="section-title">திருமண அழைப்பிதழ்</h2>
+
+<div class="card">
+
+<p style="font-size:30px;color:gold;">
+ஜெயராஜ் ❤️ ஜோதிரோஷினி
+</p>
+
+<br>
+
+<p>
+எங்கள் குடும்பத்தினருடன் இணைந்து,<br>
+எங்கள் திருமண விழாவில் தங்களின்<br>
+அன்பான வருகையையும் ஆசீர்வாதங்களையும்<br>
+அன்புடன் வரவேற்கிறோம்.
+</p>
+
+</div>
+
+</section>
+
+<!-- TAMIL BETROTHAL -->
+
+<section class="section tamil">
+
+<div class="card">
+
+<h3>நிச்சயதார்த்த விழா</h3>
+
+<p>
+06 செப்டம்பர் 2026<br>
+மாலை 6:30 மணி – 8:00 மணி
+</p>
+
+<br>
+
+<p>
+திண்டுக்கல் பேட்டை சாத்தாங்குடி சத்திரிய நாடார் உறவின்முறை மண்டபம்,<br>
+யானைத்தேப்பம், மதுரை சாலை, திண்டுக்கல்
+</p>
+
+</div>
+
+</section>
+
+<!-- TAMIL WEDDING -->
+
+<section class="section tamil">
+
+<div class="card">
+
+<h3>திருமண விழா</h3>
+
+<p>
+07 செப்டம்பர் 2026<br>
+காலை 6:00 மணி – 7:00 மணி
+</p>
+
+<br>
+
+<p>
+திண்டுக்கல் பேட்டை சாத்தாங்குடி சத்திரிய நாடார் உறவின்முறை மண்டபம்,<br>
+யானைத்தேப்பம், மதுரை சாலை, திண்டுக்கல்
+</p>
+
+</div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="footer tamil">
+
+<div class="quote">
+“இவ்விழாவில் தங்கள் வருகையாலும்,<br>
+ஆசீர்வாதங்களாலும் மணமக்களை<br>
+வாழ்வில் வளமுடன் ஆசீர்வதிக்க<br>
+அன்புடன் அழைக்கிறோம்.”
+</div>
+
+</section>
+
+<script>
+
+const envelope = document.getElementById("envelope");
+const container = document.getElementById("envelopeContainer");
+
+envelope.addEventListener("click", ()=>{
+
+envelope.classList.add("open");
+
+setTimeout(()=>{
+container.style.opacity="0";
+container.style.visibility="hidden";
+},1500);
+
+});
+
+</script>
+
+</body>
+</html>
